@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Momo">
+<title>限時免費APP</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #000;
+    color: #f5f5f7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.55;
+  }
+  header { padding: 28px 20px 6px; max-width: 1400px; margin: 0 auto; }
+  h1 { margin: 0; font-size: 1.9rem; }
+  .author { margin: 6px 0 0; color: #a1a1a6; font-size: .95rem; }
+  main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 18px 14px 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  /* 電腦版：依顯示寬度由左至右排列、自動換行 */
+  @media (min-width: 720px) {
+    main { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+  }
+  article {
+    background: #111113;
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+  .head { display: flex; gap: 14px; align-items: flex-start; }
+  .icon {
+    flex: 0 0 52px;
+    width: 52px; height: 52px;
+    border-radius: 14px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    background: #1c1c1e;
+  }
+  .icon.youmod { background: #e62117; }
+  .icon.tank { background: #2f4f2f; }
+  .icon.coffee { background: #4b2e2b; }
+  .icon.body { background: #14532d; }
+  h2 { margin: 2px 0 0; font-size: 1.28rem; line-height: 1.35; }
+  .body { margin: 14px 0 0; font-size: 1.02rem; color: #e8e8ea; }
+  .body a { color: #0a84ff; text-decoration: none; word-break: break-all; }
+  .body a:hover { text-decoration: underline; }
+  .art {
+    margin-top: 16px;
+    border-radius: 14px;
+    min-height: 190px;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    padding: 24px 18px;
+    background: #1c1c1e;
+  }
+  .art .big { font-size: 4.2rem; line-height: 1.1; }
+  .art .cap { margin-top: 10px; font-weight: 700; font-size: 1.15rem; }
+  .art .sub { margin-top: 4px; color: #a1a1a6; font-size: .92rem; }
+  .art.feeddo { background: linear-gradient(160deg, #0b2e1f, #000); }
+  .art.feeddo .cap { color: #30d158; }
+  .art.youmod { background: linear-gradient(160deg, #e62117, #7a0d08); }
+  .art.tank { background: linear-gradient(160deg, #334155, #0f172a); }
+  .art.coffee { background: linear-gradient(160deg, #5b3a29, #1c1008); }
+  .art.body { background: linear-gradient(160deg, #14532d, #052e16); }
+  .time {
+    margin-top: auto;
+    padding-top: 14px;
+    text-align: right;
+    color: #8e8e93;
+    font-size: .95rem;
+  }
+  footer {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 14px 20px 36px;
+    color: #8e8e93;
+    font-size: .88rem;
+  }
+  footer h3 { color: #a1a1a6; font-size: .95rem; margin: 0 0 8px; }
+  footer ul { margin: 0; padding-left: 1.2em; }
+  footer li { margin: 3px 0; }
+  footer a { color: #0a84ff; text-decoration: none; word-break: break-all; }
+</style>
+</head>
+<body>
+<header>
+  <h1>限時免費APP</h1>
+  <p class="author">作者：Momo</p>
+</header>
+
+<main>
+  <article>
+    <div class="head">
+      <div class="icon" aria-hidden="true">🗞️</div>
+      <h2>FeedDo 是免費的裝置端 AI RSS 新聞閱讀器</h2>
+    </div>
+    <p class="body">開發者 12 月 26 日公告這款新 app 完全免費、沒有訂閱或內購，也不用帳號、沒有廣告與追蹤。貼上網站網址就能追蹤訂閱並用裝置端 AI 做每日摘要與問答，介面只有英文和土耳其文，需 iOS 18 以上。</p>
+    <div class="art feeddo" aria-hidden="true">
+      <div class="big">🗞️</div>
+      <div class="cap">Your day, summarized.</div>
+      <div class="sub">Daily AI digests from all your sources.</div>
+    </div>
+    <div class="time" data-collected="2026-12-27T11:12:00+08:00"></div>
+  </article>
+
+  <article>
+    <div class="head">
+      <div class="icon youmod" aria-hidden="true">▶️</div>
+      <h2>YouMod 免費接手 YTLite 的 YouTube 功能</h2>
+    </div>
+    <p class="body">YTLite 改名 YouTube Plus 後已改訂閱制，免費開源的 YouMod 補上了這個位置，內建 SponsorBlock 與下載功能，在 Sileo 或 Zebra 加入 <a href="https://tonwalter888.github.io/youmod-repo/">tonwalter888.github.io/youmod-repo/</a> 就能安裝，需 iOS 15 以上。</p>
+    <div class="art youmod" aria-hidden="true">
+      <div class="big">▶️🪄</div>
+      <div class="cap">YouMod</div>
+      <div class="sub">SponsorBlock 與下載功能</div>
+    </div>
+    <div class="time" data-collected="2026-12-27T11:11:00+08:00"></div>
+  </article>
+
+  <article>
+    <div class="head">
+      <div class="icon tank" aria-hidden="true">🛡️</div>
+      <h2>Hold the Front</h2>
+    </div>
+    <p class="body">塔防遊戲，親自開裝甲車撿廢料蓋防線。<a href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6842032107&amp;code=LIGNE2026">一鍵領取</a>，五千組先搶先贏，截止 2026-12-31。</p>
+    <div class="art tank" aria-hidden="true">
+      <div class="big">🛡️</div>
+      <div class="cap">Hold the Front</div>
+      <div class="sub">塔防遊戲</div>
+    </div>
+    <div class="time" data-collected="2026-12-12T00:00:00+08:00"></div>
+  </article>
+
+  <article>
+    <div class="head">
+      <div class="icon coffee" aria-hidden="true">☕</div>
+      <h2>Mindful Coffee</h2>
+    </div>
+    <p class="body">追蹤咖啡因攝取，預估何時能好好睡覺。代碼 GOETHE2027，App 內 Settings 的 Organization Access 輸入，截止 2027-01-03。</p>
+    <div class="art coffee" aria-hidden="true">
+      <div class="big">☕</div>
+      <div class="cap">Mindful Coffee</div>
+      <div class="sub">咖啡因追蹤</div>
+    </div>
+    <div class="time" data-collected="2026-12-12T00:00:00+08:00"></div>
+  </article>
+
+  <article>
+    <div class="head">
+      <div class="icon body" aria-hidden="true">💪</div>
+      <h2>Mindful Body</h2>
+    </div>
+    <p class="body">記錄訓練與身體數據。代碼 GOETHE2027，App 內 Settings 的 Organization Access 輸入，截止 2027-01-03。</p>
+    <div class="art body" aria-hidden="true">
+      <div class="big">💪</div>
+      <div class="cap">Mindful Body</div>
+      <div class="sub">訓練與身體數據</div>
+    </div>
+    <div class="time" data-collected="2026-12-12T00:00:00+08:00"></div>
+  </article>
+</main>
+
+<footer>
+  <h3>引用來源</h3>
+  <ul>
+    <li>FeedDo：開發者 2026-12-26 公告。</li>
+    <li>YouMod：<a href="https://tonwalter888.github.io/youmod-repo/">YouMod 官方 repo</a>。</li>
+    <li>Hold the Front：<a href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6842032107&amp;code=LIGNE2026">App Store 兌換連結</a>。</li>
+    <li>Mindful Coffee：開發者提供的組織代碼。</li>
+    <li>Mindful Body：開發者提供的組織代碼。</li>
+  </ul>
+  <p>作者：Momo</p>
+</footer>
+
+<script>
+  function relativeTime(iso) {
+    var diff = Date.now() - new Date(iso).getTime();
+    if (diff < 0) diff = 0;
+    var minutes = Math.floor(diff / 60000);
+    if (minutes < 1) return "剛剛";
+    if (minutes < 60) return minutes + "分鐘";
+    var hours = Math.floor(minutes / 60);
+    if (hours < 24) return hours + "小時";
+    var days = Math.floor(hours / 24);
+    if (days < 7) return days + "天";
+    var weeks = Math.floor(days / 7);
+    if (weeks < 5) return weeks + "週";
+    var months = Math.floor(days / 30);
+    if (months < 12) return months + "個月";
+    return Math.floor(days / 365) + "年";
+  }
+  function renderTimes() {
+    document.querySelectorAll(".time[data-collected]").forEach(function (el) {
+      el.textContent = relativeTime(el.getAttribute("data-collected"));
+    });
+  }
+  renderTimes();
+  setInterval(renderTimes, 60000);
+</script>
+</body>
+</html>
